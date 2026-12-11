@@ -1,4 +1,4 @@
-# Spotify Music Analytics Dashboard
+# Spotify Music Analytics Dashboard 
 
 ## Project Overview
 The Spotify Music Analytics Dashboard is an interactive data visualization project developed using Microsoft Power BI. It analyzes Spotify track data to explore music popularity, genres, albums, and audio characteristics.
